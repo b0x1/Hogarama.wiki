@@ -1,6 +1,6 @@
 # Why?
 
-Issues are about **communication**. It foremost serves the communication within your developer team, but it can also facilitate the communication with customers when well-written issues can be simply copied-and-pasted into release notes. 
+Issues are about **communication**. It foremost serves the communication within your development team, but it can also facilitate the communication with customers when well-written issues can be simply copied-and-pasted into release notes. 
 
 It may feel complicated and unnecessary to invest so much time into writing documentation that you could spend writing great codes, but if the rest of your team does not know what you want or misunderstand your point, then you are wasting other people's time and still remain an one-man army against the problem that you want to address. 
 
@@ -15,7 +15,7 @@ A good issue should
 3. sketch the solution: be **actionable**
 4. solve one specific problem 
 
-If you have many different problems in mind, then try to separate each of them into a self-contained issue. Put yourself into the role of someone who is unfamiliar with the problem and ask yourself: How can I make it understandable to him?
+If you have many different problems in mind, then try to separate each of them into a self-contained issue. Put yourself into the role of someone who is unfamiliar with the problem and ask yourself: How can I make it understandable to them?
 
 The title should be short and concise, it should state the relevant problem, and nothing more. Everything else goes into the body. Start with the context in which the problem lives: How does it affect the whole project? Detail the problem in such a way that your colleague can follow your thought process and implement a solution independent of you.
 

@@ -4,7 +4,7 @@ Without proper care, Git easily devolves into a memory graveyard, and even thoug
 
 To prevent the commit review and code maintenance from becoming an outbreak of raging frustration, we want to encourage our developers to adhere to some simple rules how to write the commit messages and communicate their work. 
 
-# How
+# How!
 
 First, organise your commits into logically self-contained (atomic) changesets. If you have worked on many issues, try to split them up and commit the changes for each issue separately. 
 
@@ -53,7 +53,7 @@ according to [Chris Beams](https://chris.beams.io/posts/git-commit/)
  7.   Use the body to explain **what and why** vs. how (your code tells the how)
 
 
-# Linking to Issue
+## Linking to Issue
 
 If your commit closes a well-written issue, then you can simply write an one-liner like:
 ``` 

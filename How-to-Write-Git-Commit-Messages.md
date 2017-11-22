@@ -8,6 +8,15 @@ To prevent the commit review and code maintenance from becoming an outbreak of r
 
 First, organise your commits into logically self-contained (atomic) changesets. If you have worked on many issues, try to split them up and commit the changes for each issue separately. 
 
+Have you collaborators in mind while you write: Your commit message should not be a mnemonic device for you to remember what you did, but communicate to others (and yourself in two weeks) your work. It should tell what you did and why. The changes themselves tell how it was done. 
+
+Git and IDEs offer great tooling to visualise the code changes and there is no need for redundant comments in the git message. Tell what is not in the code: 
+
+1. **Motivation**: Why did you make the changes?
+2. **Goal**: What will your changes achieve?
+
+## Message Format 
+
 Consult [Tim Pope's template](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html) (from [[http://git-scm.com/book/ch5-2.html]])
 
 > ```

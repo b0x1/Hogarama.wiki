@@ -2,7 +2,7 @@
 
 Without proper care, Git easily devolves into a memory graveyard, and even though all information is present, retrieving it becomes a despairing walk through a bewildering maze with many dead-end branches and indecipherable signposts. 
 
-To prevent the commit review and code maintenance from becoming an outbreak of raging frustration, we want to encourage our developers to adhere to some simple rules how to write the commit messages and communicate their work. 
+To prevent the commit review and code maintenance from becoming an outbreak of raging frustration, we want to encourage our developers to adhere to some simple rules on how to write the commit messages and communicate their work. 
 
 # How!
 

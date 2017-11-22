@@ -1,0 +1,1 @@
+This is a Hogarama documentation for Git commit message and issue writing guidelines.

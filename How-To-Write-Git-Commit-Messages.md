@@ -57,8 +57,9 @@ according to [Chris Beams](https://chris.beams.io/posts/git-commit/)
 
 If your commit closes a well-written issue, then you can simply write an one-liner like:
 ``` 
-Fix #issue-no° 
+Fix #issue-no° Wrong calculation of water for roses
 ```
+Never write only the issue number since nowbody knows all issue numbers by heart. 
 And assuming you adhere as closely to the issue writing guideline as to this how-to, your colleagues will be informed by the issue itself about your work.
 
 

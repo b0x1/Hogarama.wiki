@@ -29,5 +29,6 @@ If your issue is well-written, you save your colleagues the time and trouble to 
 
 # Sources
 
+- [James Routley] (https://routley.io/tech/2017/11/23/logbook.html)
 - [Wiredcraft](https://wiredcraft.com/blog/how-we-write-our-github-issues/)
 - [GitHub Guides](https://guides.github.com/features/issues/)
